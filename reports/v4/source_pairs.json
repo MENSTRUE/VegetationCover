@@ -1,0 +1,207 @@
+[
+  {
+    "scene": "m-33-20-d-c-4-2",
+    "rgb": "images/M-33-20-D-c-4-2.tif",
+    "mask": "masks/M-33-20-D-c-4-2.tif"
+  },
+  {
+    "scene": "m-33-20-d-d-3-3",
+    "rgb": "images/M-33-20-D-d-3-3.tif",
+    "mask": "masks/M-33-20-D-d-3-3.tif"
+  },
+  {
+    "scene": "m-33-32-b-b-4-4",
+    "rgb": "images/M-33-32-B-b-4-4.tif",
+    "mask": "masks/M-33-32-B-b-4-4.tif"
+  },
+  {
+    "scene": "m-33-48-a-c-4-4",
+    "rgb": "images/M-33-48-A-c-4-4.tif",
+    "mask": "masks/M-33-48-A-c-4-4.tif"
+  },
+  {
+    "scene": "m-33-7-a-d-2-3",
+    "rgb": "images/M-33-7-A-d-2-3.tif",
+    "mask": "masks/M-33-7-A-d-2-3.tif"
+  },
+  {
+    "scene": "m-33-7-a-d-3-2",
+    "rgb": "images/M-33-7-A-d-3-2.tif",
+    "mask": "masks/M-33-7-A-d-3-2.tif"
+  },
+  {
+    "scene": "m-34-32-b-a-4-3",
+    "rgb": "images/M-34-32-B-a-4-3.tif",
+    "mask": "masks/M-34-32-B-a-4-3.tif"
+  },
+  {
+    "scene": "m-34-32-b-b-1-3",
+    "rgb": "images/M-34-32-B-b-1-3.tif",
+    "mask": "masks/M-34-32-B-b-1-3.tif"
+  },
+  {
+    "scene": "m-34-5-d-d-4-2",
+    "rgb": "images/M-34-5-D-d-4-2.tif",
+    "mask": "masks/M-34-5-D-d-4-2.tif"
+  },
+  {
+    "scene": "m-34-51-c-b-2-1",
+    "rgb": "images/M-34-51-C-b-2-1.tif",
+    "mask": "masks/M-34-51-C-b-2-1.tif"
+  },
+  {
+    "scene": "m-34-51-c-d-4-1",
+    "rgb": "images/M-34-51-C-d-4-1.tif",
+    "mask": "masks/M-34-51-C-d-4-1.tif"
+  },
+  {
+    "scene": "m-34-55-b-b-4-1",
+    "rgb": "images/M-34-55-B-b-4-1.tif",
+    "mask": "masks/M-34-55-B-b-4-1.tif"
+  },
+  {
+    "scene": "m-34-56-a-b-1-4",
+    "rgb": "images/M-34-56-A-b-1-4.tif",
+    "mask": "masks/M-34-56-A-b-1-4.tif"
+  },
+  {
+    "scene": "m-34-6-a-d-2-2",
+    "rgb": "images/M-34-6-A-d-2-2.tif",
+    "mask": "masks/M-34-6-A-d-2-2.tif"
+  },
+  {
+    "scene": "m-34-65-d-a-4-4",
+    "rgb": "images/M-34-65-D-a-4-4.tif",
+    "mask": "masks/M-34-65-D-a-4-4.tif"
+  },
+  {
+    "scene": "m-34-65-d-c-4-2",
+    "rgb": "images/M-34-65-D-c-4-2.tif",
+    "mask": "masks/M-34-65-D-c-4-2.tif"
+  },
+  {
+    "scene": "m-34-65-d-d-4-1",
+    "rgb": "images/M-34-65-D-d-4-1.tif",
+    "mask": "masks/M-34-65-D-d-4-1.tif"
+  },
+  {
+    "scene": "m-34-68-b-a-1-3",
+    "rgb": "images/M-34-68-B-a-1-3.tif",
+    "mask": "masks/M-34-68-B-a-1-3.tif"
+  },
+  {
+    "scene": "m-34-77-b-c-2-3",
+    "rgb": "images/M-34-77-B-c-2-3.tif",
+    "mask": "masks/M-34-77-B-c-2-3.tif"
+  },
+  {
+    "scene": "n-33-104-a-c-1-1",
+    "rgb": "images/N-33-104-A-c-1-1.tif",
+    "mask": "masks/N-33-104-A-c-1-1.tif"
+  },
+  {
+    "scene": "n-33-119-c-c-3-3",
+    "rgb": "images/N-33-119-C-c-3-3.tif",
+    "mask": "masks/N-33-119-C-c-3-3.tif"
+  },
+  {
+    "scene": "n-33-130-a-d-3-3",
+    "rgb": "images/N-33-130-A-d-3-3.tif",
+    "mask": "masks/N-33-130-A-d-3-3.tif"
+  },
+  {
+    "scene": "n-33-130-a-d-4-4",
+    "rgb": "images/N-33-130-A-d-4-4.tif",
+    "mask": "masks/N-33-130-A-d-4-4.tif"
+  },
+  {
+    "scene": "n-33-139-c-d-2-2",
+    "rgb": "images/N-33-139-C-d-2-2.tif",
+    "mask": "masks/N-33-139-C-d-2-2.tif"
+  },
+  {
+    "scene": "n-33-139-c-d-2-4",
+    "rgb": "images/N-33-139-C-d-2-4.tif",
+    "mask": "masks/N-33-139-C-d-2-4.tif"
+  },
+  {
+    "scene": "n-33-139-d-c-1-3",
+    "rgb": "images/N-33-139-D-c-1-3.tif",
+    "mask": "masks/N-33-139-D-c-1-3.tif"
+  },
+  {
+    "scene": "n-33-60-d-c-4-2",
+    "rgb": "images/N-33-60-D-c-4-2.tif",
+    "mask": "masks/N-33-60-D-c-4-2.tif"
+  },
+  {
+    "scene": "n-33-60-d-d-1-2",
+    "rgb": "images/N-33-60-D-d-1-2.tif",
+    "mask": "masks/N-33-60-D-d-1-2.tif"
+  },
+  {
+    "scene": "n-33-96-d-d-1-1",
+    "rgb": "images/N-33-96-D-d-1-1.tif",
+    "mask": "masks/N-33-96-D-d-1-1.tif"
+  },
+  {
+    "scene": "n-34-106-a-b-3-4",
+    "rgb": "images/N-34-106-A-b-3-4.tif",
+    "mask": "masks/N-34-106-A-b-3-4.tif"
+  },
+  {
+    "scene": "n-34-106-a-c-1-3",
+    "rgb": "images/N-34-106-A-c-1-3.tif",
+    "mask": "masks/N-34-106-A-c-1-3.tif"
+  },
+  {
+    "scene": "n-34-140-a-b-3-2",
+    "rgb": "images/N-34-140-A-b-3-2.tif",
+    "mask": "masks/N-34-140-A-b-3-2.tif"
+  },
+  {
+    "scene": "n-34-140-a-b-4-2",
+    "rgb": "images/N-34-140-A-b-4-2.tif",
+    "mask": "masks/N-34-140-A-b-4-2.tif"
+  },
+  {
+    "scene": "n-34-140-a-d-3-4",
+    "rgb": "images/N-34-140-A-d-3-4.tif",
+    "mask": "masks/N-34-140-A-d-3-4.tif"
+  },
+  {
+    "scene": "n-34-140-a-d-4-2",
+    "rgb": "images/N-34-140-A-d-4-2.tif",
+    "mask": "masks/N-34-140-A-d-4-2.tif"
+  },
+  {
+    "scene": "n-34-61-b-a-1-1",
+    "rgb": "images/N-34-61-B-a-1-1.tif",
+    "mask": "masks/N-34-61-B-a-1-1.tif"
+  },
+  {
+    "scene": "n-34-66-c-c-4-3",
+    "rgb": "images/N-34-66-C-c-4-3.tif",
+    "mask": "masks/N-34-66-C-c-4-3.tif"
+  },
+  {
+    "scene": "n-34-77-a-b-1-4",
+    "rgb": "images/N-34-77-A-b-1-4.tif",
+    "mask": "masks/N-34-77-A-b-1-4.tif"
+  },
+  {
+    "scene": "n-34-94-a-b-2-4",
+    "rgb": "images/N-34-94-A-b-2-4.tif",
+    "mask": "masks/N-34-94-A-b-2-4.tif"
+  },
+  {
+    "scene": "n-34-97-c-b-1-2",
+    "rgb": "images/N-34-97-C-b-1-2.tif",
+    "mask": "masks/N-34-97-C-b-1-2.tif"
+  },
+  {
+    "scene": "n-34-97-d-c-2-4",
+    "rgb": "images/N-34-97-D-c-2-4.tif",
+    "mask": "masks/N-34-97-D-c-2-4.tif"
+  }
+]

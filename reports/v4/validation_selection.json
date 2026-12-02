@@ -1,0 +1,8 @@
+{
+  "criterion": "five-class validation mIoU ONLY",
+  "v3_matched_val_miou": 0.7091173504937789,
+  "v4_best_val_miou": 0.7091173504937789,
+  "selected_epoch": 0,
+  "source_v3_sha256": "0e517e6e509a14cba0a8fd315e83c235c8d4562a891c3818590b62759748fb83",
+  "fine_tuning_improved_validation": false
+}

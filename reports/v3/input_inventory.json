@@ -1,0 +1,446 @@
+{
+  "source_mode": "directory",
+  "source": "/kaggle/input/datasets/wafabila/vegetationcover-dataset/sources/landcover.ai.v1",
+  "files": [
+    {
+      "relative_path": "README_KAGGLE.md",
+      "size_bytes": 2572,
+      "sha256": "0caeed828bce9c1fdb508aa89b50a3297b3d9626303fa5a3f2c9da405febc006"
+    },
+    {
+      "relative_path": "manifest.json",
+      "size_bytes": 693,
+      "sha256": "158494b04dc7d9feb3d9c264a726face7b71f4e722e6174c87056bf4c99d926e"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-33-20-D-c-4-2.tif",
+      "size_bytes": 53530278,
+      "sha256": "3720b6b4af4318d676f464d1c220a39025dc27e9bd5b4672b29b1abf930ef915"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-33-20-D-d-3-3.tif",
+      "size_bytes": 51830042,
+      "sha256": "6b9ee0cff56f99983bf781b3ad596fe45a06c5f02207e7535f54ed8c3706d75a"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-33-32-B-b-4-4.tif",
+      "size_bytes": 32113758,
+      "sha256": "208d7de41b8e55db9cf0772a6633284ecb1331430f8f6009c2124727fcf11e26"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-33-48-A-c-4-4.tif",
+      "size_bytes": 43051154,
+      "sha256": "dc9450f3069bba92a37fb13da5e6570926fdb1b7d449c66e61200e6911a7a0de"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-33-7-A-d-2-3.tif",
+      "size_bytes": 54833110,
+      "sha256": "01ca3573130f3a32f30bdd2d1c2f643e2aa081e16d7d5d61f4a85e74f5498363"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-33-7-A-d-3-2.tif",
+      "size_bytes": 53084110,
+      "sha256": "eb8f69653e8dfc5fbafd8b5754eb2c6616bb17c1736728ac8d42f3adb93441b6"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-32-B-a-4-3.tif",
+      "size_bytes": 36864402,
+      "sha256": "cff8e4471dbb0b61860294975848e8308c34da7074f3e4c033044d0ef863a7f9"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-32-B-b-1-3.tif",
+      "size_bytes": 41697646,
+      "sha256": "874fe8fa5a28f81be10b7e6f6bd828dc2784e524b354293f458d7d221a4a0f75"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-5-D-d-4-2.tif",
+      "size_bytes": 36232406,
+      "sha256": "fe09e4f023c7e36fb238f369a5d3ea0765b5b7aa0099e641db856d50174bf39a"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-51-C-b-2-1.tif",
+      "size_bytes": 41090382,
+      "sha256": "f9ce30f5acf24fcda85df5eab8aa0c9b3870939dbdab197bbf5a97beed29f4ec"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-51-C-d-4-1.tif",
+      "size_bytes": 52021178,
+      "sha256": "86af707446ab291a28c82af31caa3f622ee8d9eacbdbd8eb53ccfd1af2337f47"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-55-B-b-4-1.tif",
+      "size_bytes": 45649426,
+      "sha256": "2a1e15900c066d0794b9e517e877c111dfabc62449451e3c28cd6f40380b89bb"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-56-A-b-1-4.tif",
+      "size_bytes": 47497198,
+      "sha256": "5d05798b9b71a1d20ea54594543073dbbc1714466916785246fc277abc8eefc0"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-6-A-d-2-2.tif",
+      "size_bytes": 42248730,
+      "sha256": "63d745b891893e816d4f4e5e8c0e6b245ec379fb662605244d0718155a5c03d3"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-65-D-a-4-4.tif",
+      "size_bytes": 53461254,
+      "sha256": "661b7cb8e16039e19616b877e48bdf171326e9903cd20a4cc0ee4acf8d54c557"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-65-D-c-4-2.tif",
+      "size_bytes": 46671478,
+      "sha256": "c85b27fd11d5a24222a3d7d8ddf079ea279278d77be7cc6c6760bb7dc2be7514"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-65-D-d-4-1.tif",
+      "size_bytes": 40087198,
+      "sha256": "fde0b54117fd9592cc9f469282504b10d00cc59362471834ba9152313a0eefab"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-68-B-a-1-3.tif",
+      "size_bytes": 58372966,
+      "sha256": "da5e97ca5a1c2c56a3a2acc87139123f981757d83dd2de8206c690134e18c9c8"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/M-34-77-B-c-2-3.tif",
+      "size_bytes": 42827946,
+      "sha256": "69a604542e6a777492c594a349f4822943bb16d9ac1c49b2a7850564c39f2c3f"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-104-A-c-1-1.tif",
+      "size_bytes": 42817314,
+      "sha256": "1248c6e5997c3a29aab5275a231c3669a957a6a3e2cfcbadcc749f1143e1f18c"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-119-C-c-3-3.tif",
+      "size_bytes": 9980082,
+      "sha256": "a9273030145e05329257061b78beecce8bb1a2bc67df7104ff86da9098bbc0f2"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-130-A-d-3-3.tif",
+      "size_bytes": 34395342,
+      "sha256": "782694fe868ac2435dd9781420c7ed31ca4ae87cb24624bddf77781d53b409cd"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-130-A-d-4-4.tif",
+      "size_bytes": 45003254,
+      "sha256": "aa2a4edca87e642831b2b601df27898d496a195ebbd46144a54eb511dff27e41"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-139-C-d-2-2.tif",
+      "size_bytes": 42124574,
+      "sha256": "fe0b50c13c1a11a36384e29fc1a2acf4ac63bf7de125873f44312759a6b2d549"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-139-C-d-2-4.tif",
+      "size_bytes": 41618250,
+      "sha256": "1182dfc507d22562f001e2e21d6fe0abacfeeb620a7d9fb1b29b3d933991e327"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-139-D-c-1-3.tif",
+      "size_bytes": 41555466,
+      "sha256": "85688b3786f09008209616849f4af9ffa8316bffaec8441cf9aca423eb338f48"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-60-D-c-4-2.tif",
+      "size_bytes": 9253058,
+      "sha256": "6621bf251c3b511e05e01c20b72df9725cd0d6dcb108b8dfed7cc12a7f888525"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-60-D-d-1-2.tif",
+      "size_bytes": 11513390,
+      "sha256": "3e9de1f64e9c15825614934c38ef8819a5c5cc753c50667d17f649920f2cbc53"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-33-96-D-d-1-1.tif",
+      "size_bytes": 11633354,
+      "sha256": "fb4ed225ed403b64281e24c1363369ac1b56821f104ab68b6a8f9a5316113728"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-106-A-b-3-4.tif",
+      "size_bytes": 45369342,
+      "sha256": "93dc820e53f59a984fc3b78400f09fefaf7b31738c870f1efef8da777fcbfee5"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-106-A-c-1-3.tif",
+      "size_bytes": 36652498,
+      "sha256": "431b8dc8c38b3d0449478dcf36853ba5e71beb3482754261645fbe90762d701e"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-140-A-b-3-2.tif",
+      "size_bytes": 28618526,
+      "sha256": "911dd1b30afe27fcdd1c6740659d0a6e77330b54f6da933a940e0708cb201007"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-140-A-b-4-2.tif",
+      "size_bytes": 28731014,
+      "sha256": "23f38c98f7731b9ed8e0be18b4577c7af173b858cb512db51b8298068b019273"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-140-A-d-3-4.tif",
+      "size_bytes": 46882190,
+      "sha256": "c3b384180a68402574284058d9e0f41a078effc30c70c341a155b6ddc776cdc8"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-140-A-d-4-2.tif",
+      "size_bytes": 33052554,
+      "sha256": "4493f9d660cf9dbbb59436ee94070f9ad8c6884a9436e7b5bfec86f798074a74"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-61-B-a-1-1.tif",
+      "size_bytes": 10651354,
+      "sha256": "898ff5967bcbf39909e18579646922cbf89c4b8f9d8abd1ee094e1bfa78c58e4"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-66-C-c-4-3.tif",
+      "size_bytes": 6928834,
+      "sha256": "f053461cd11ad4b16b223033cf8c0e0c20b714a96d8501b6c72d1c5015dfde19"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-77-A-b-1-4.tif",
+      "size_bytes": 43149918,
+      "sha256": "86ff1ce462d3cd9be147f5648697681a69a2c4721159aef21ae1cb364e0a5a6b"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-94-A-b-2-4.tif",
+      "size_bytes": 41473866,
+      "sha256": "8d43089fb0bde0c4632f97dd14c317ded11d2a4a43ce5554dd2a8961119b08ab"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-97-C-b-1-2.tif",
+      "size_bytes": 12377642,
+      "sha256": "355cf729ac50dcfccae6f4620c0a7e14df7166cfb6c50d5e4ba9c995d3a2cfee"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/images/N-34-97-D-c-2-4.tif",
+      "size_bytes": 10776546,
+      "sha256": "bb8f5af94c627d2a75575bd445810e6c2a4fc5fde3796b20c5ae63d9ec6f9241"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-33-20-D-c-4-2.tif",
+      "size_bytes": 988606,
+      "sha256": "aca7be8984acc68e9e29d4bf36732825520adc74faf467669ce0d8f20c9b5219"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-33-20-D-d-3-3.tif",
+      "size_bytes": 1203828,
+      "sha256": "5bd8cfe03a219adf28669dc38bb9b6b8377ac3d287fac1ef92de4cb05c8aa5a3"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-33-32-B-b-4-4.tif",
+      "size_bytes": 898166,
+      "sha256": "09648b9c2d85412fa840d0b258360a55058010d4d03e7740084b2d945c0be36e"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-33-48-A-c-4-4.tif",
+      "size_bytes": 1086273,
+      "sha256": "fbe34a687e196c29ab63b7924ef0146dea090d698e87fadc23f8f5aa87e13ff4"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-33-7-A-d-2-3.tif",
+      "size_bytes": 981474,
+      "sha256": "333255482693eb0a0fa05702026e561c4868674a6e5020d2d03b26a554209c24"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-33-7-A-d-3-2.tif",
+      "size_bytes": 1472468,
+      "sha256": "c8802f57308677835d89fa302855cacd40e9f005effa319ef046174f44b29023"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-32-B-a-4-3.tif",
+      "size_bytes": 1122905,
+      "sha256": "4b648111cc65cdbc440039f73fc6a5c9cf287957a5f9e67c599f7c472d3a7cf6"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-32-B-b-1-3.tif",
+      "size_bytes": 1151626,
+      "sha256": "9bd08403cf45afb0cfaedf96ec0049e7f124a84efea93944eae5a5450661b8a5"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-5-D-d-4-2.tif",
+      "size_bytes": 818485,
+      "sha256": "1f1b6d4dcd0f36664d637ed647c6868d77aa44da20f83fc93a930a6d7f8d41dc"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-51-C-b-2-1.tif",
+      "size_bytes": 882435,
+      "sha256": "2038dcfd9ff26cfe84858b48318d70af2150df1f0ade3b86157d0107fd17138d"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-51-C-d-4-1.tif",
+      "size_bytes": 1422055,
+      "sha256": "46ee81173bf10567bace4394311aa441dc67e081ccb04bddd755fce567aaaf1f"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-55-B-b-4-1.tif",
+      "size_bytes": 1136202,
+      "sha256": "d00d1a3e7c77204233989875963eeeaf488dada903f31f1876b58596505ae988"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-56-A-b-1-4.tif",
+      "size_bytes": 1001635,
+      "sha256": "d5b79820733ce72fd52ff8c3c0adfaeeacc8b5f13a7c8a4341786ccec1d27363"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-6-A-d-2-2.tif",
+      "size_bytes": 1072050,
+      "sha256": "52ccf8c0b82561280c191a76affb5030e9475e8554a277b1519f9ad7e3cf85b9"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-65-D-a-4-4.tif",
+      "size_bytes": 842206,
+      "sha256": "d186a364e732843d51ec112d0c96f6d2059ab49abdfe5e705b655d028d298350"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-65-D-c-4-2.tif",
+      "size_bytes": 904121,
+      "sha256": "8ecb89966d70f501ba06fb56d9d32115a38073695675774cf81dd543045b5f82"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-65-D-d-4-1.tif",
+      "size_bytes": 1283482,
+      "sha256": "8cea84df2c072bedac524bdddd71c03547b9d3555dcd4e89b672cc79c728bd5f"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-68-B-a-1-3.tif",
+      "size_bytes": 1537601,
+      "sha256": "60d3b2c8517c98a1feae0cdea054b4c55d4e99c9b90a9fca29e67e0c4c53ed83"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/M-34-77-B-c-2-3.tif",
+      "size_bytes": 1152527,
+      "sha256": "46aca6cb1ec69414e6dcd172e265d731874b74508d94caac6400d8f848f99f98"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-104-A-c-1-1.tif",
+      "size_bytes": 1381529,
+      "sha256": "ba90fd892e690563f43b64d0ef03d5f04ac121e01f4b6f15f2d29c34c1cd4c52"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-119-C-c-3-3.tif",
+      "size_bytes": 414086,
+      "sha256": "0f9a8ee3e3d07c93c355764a939e698a9552a2f3261eba0b63a52e6f84447857"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-130-A-d-3-3.tif",
+      "size_bytes": 589940,
+      "sha256": "768bbe562b6cf708db245418a48d80a3ed979be5fd592d2e95d41957612f13ac"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-130-A-d-4-4.tif",
+      "size_bytes": 1704803,
+      "sha256": "ceaac51b4d2c1785a5dac0611a1d2ff9c2ac306d203af7c0e79a71fc3b35b460"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-139-C-d-2-2.tif",
+      "size_bytes": 1258684,
+      "sha256": "150c7162e9f476aface4309ff0082daa2009416906f1eef71663774ab365962a"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-139-C-d-2-4.tif",
+      "size_bytes": 958644,
+      "sha256": "4b721437b20a590c0dad984cfafb92f50290ce4cf15bc7d30fdcffdf16b74b2a"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-139-D-c-1-3.tif",
+      "size_bytes": 782524,
+      "sha256": "a2aaec51edee1f0d734b3e2d648216e007791d5b29ca2e310aea953619895dac"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-60-D-c-4-2.tif",
+      "size_bytes": 545468,
+      "sha256": "59f03c773ff7cfdccc77dfea88c035a074e564705a0e1f2e0b5c89f100418527"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-60-D-d-1-2.tif",
+      "size_bytes": 380244,
+      "sha256": "68f3c96bbaaa11647b46e93b17bb49c41ad11f17bd0836b048df8959f46e97ad"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-33-96-D-d-1-1.tif",
+      "size_bytes": 330037,
+      "sha256": "a4549bedf073ffa8cb77cd13acb5a65bd979c03be11edc3e994754c6e077eda5"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-106-A-b-3-4.tif",
+      "size_bytes": 754156,
+      "sha256": "bc6869d0b26499f84388c9029f39ef1d098047b8d69c02d4a368f53f849f80ef"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-106-A-c-1-3.tif",
+      "size_bytes": 1326363,
+      "sha256": "ea9116b7905d41b42c501230e89bdb0779645e9e9bd6a17786408c1c007e1507"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-140-A-b-3-2.tif",
+      "size_bytes": 1322231,
+      "sha256": "72bde05becb0393d7745109a33bcb4d59244ec36d251c1cc6fc5cd787ee7fcd3"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-140-A-b-4-2.tif",
+      "size_bytes": 1272433,
+      "sha256": "0af972aef91e1e7e386b203d089fd1faa4ef8fc3ee5f50456e51524c0a0c64e0"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-140-A-d-3-4.tif",
+      "size_bytes": 1299323,
+      "sha256": "81d7b5fcefde0f23ab6c724c22e918ee1b6228ab53d6fb5ffd54e1a04e9a72f3"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-140-A-d-4-2.tif",
+      "size_bytes": 1267024,
+      "sha256": "dff722e5ef30ead8017705fcc8885a67a6687e7a3a62f87e9c70785ac1439085"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-61-B-a-1-1.tif",
+      "size_bytes": 494015,
+      "sha256": "cebdb82f8c18376958040e2addb9fc66bbec25d2bffe892b67545f4027caf49f"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-66-C-c-4-3.tif",
+      "size_bytes": 419135,
+      "sha256": "b020e78dd6792044633cb72d9ced8f3a998ad59b716c51867bdf8b82a421ab22"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-77-A-b-1-4.tif",
+      "size_bytes": 1039377,
+      "sha256": "ef4c369eb21e9faeed9c4243cc7f1022589434167404136a2781cf2773f54427"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-94-A-b-2-4.tif",
+      "size_bytes": 855311,
+      "sha256": "84a0827c366457501d3d81ab68a5efa5a87cc2dee337213510e0971e38ace363"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-97-C-b-1-2.tif",
+      "size_bytes": 811366,
+      "sha256": "c20b7afcc4e22605a9d61fe1c65766b47437f7a3cd3112f1ab0627a177b49353"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/masks/N-34-97-D-c-2-4.tif",
+      "size_bytes": 381466,
+      "sha256": "7f3ce73d88d033163fb0fe7b17b6e776334133314c023dfeae6e8bb4d61f6293"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/split.py",
+      "size_bytes": 1397,
+      "sha256": "15ee4ca9e3fd187957addfa8f0d74ac31bc928a966f76926e11b3c33ea76daa1"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/test.txt",
+      "size_bytes": 31843,
+      "sha256": "df381ab217cb7bfd526cca4249bc863cb11d8b99edbe6837b086f513fe9c123f"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/train.txt",
+      "size_bytes": 148234,
+      "sha256": "3db55adca08bb2161448875e7798102a313a9bd4b7a2caf60892293f0ca98450"
+    },
+    {
+      "relative_path": "sources/landcover.ai.v1/val.txt",
+      "size_bytes": 31810,
+      "sha256": "521d28411921e97602eb619a55058ddb3702a743f9b4c3aefd56130ae122c6ea"
+    }
+  ]
+}

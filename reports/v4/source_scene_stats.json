@@ -1,0 +1,330 @@
+[
+  {
+    "scene": "m-33-20-d-c-4-2",
+    "split": "train",
+    "original_width": 9095,
+    "original_height": 9636,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "m-33-20-d-d-3-3",
+    "split": "test",
+    "original_width": 9095,
+    "original_height": 9631,
+    "candidates": 624,
+    "patches": 70
+  },
+  {
+    "scene": "m-33-32-b-b-4-4",
+    "split": "test",
+    "original_width": 9098,
+    "original_height": 9621,
+    "candidates": 624,
+    "patches": 70
+  },
+  {
+    "scene": "m-33-48-a-c-4-4",
+    "split": "train",
+    "original_width": 8973,
+    "original_height": 9429,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "m-33-7-a-d-2-3",
+    "split": "train",
+    "original_width": 9081,
+    "original_height": 9711,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "m-33-7-a-d-3-2",
+    "split": "train",
+    "original_width": 9088,
+    "original_height": 9715,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-32-b-a-4-3",
+    "split": "train",
+    "original_width": 9075,
+    "original_height": 9599,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-32-b-b-1-3",
+    "split": "train",
+    "original_width": 9075,
+    "original_height": 9607,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-5-d-d-4-2",
+    "split": "test",
+    "original_width": 8825,
+    "original_height": 9441,
+    "candidates": 575,
+    "patches": 70
+  },
+  {
+    "scene": "m-34-51-c-b-2-1",
+    "split": "train",
+    "original_width": 8891,
+    "original_height": 9289,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-51-c-d-4-1",
+    "split": "train",
+    "original_width": 8914,
+    "original_height": 9289,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-55-b-b-4-1",
+    "split": "train",
+    "original_width": 9147,
+    "original_height": 9556,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-56-a-b-1-4",
+    "split": "val",
+    "original_width": 9170,
+    "original_height": 9582,
+    "candidates": 600,
+    "patches": 70
+  },
+  {
+    "scene": "m-34-6-a-d-2-2",
+    "split": "test",
+    "original_width": 8818,
+    "original_height": 9470,
+    "candidates": 575,
+    "patches": 70
+  },
+  {
+    "scene": "m-34-65-d-a-4-4",
+    "split": "val",
+    "original_width": 9107,
+    "original_height": 9425,
+    "candidates": 600,
+    "patches": 70
+  },
+  {
+    "scene": "m-34-65-d-c-4-2",
+    "split": "val",
+    "original_width": 9119,
+    "original_height": 9426,
+    "candidates": 600,
+    "patches": 70
+  },
+  {
+    "scene": "m-34-65-d-d-4-1",
+    "split": "train",
+    "original_width": 9130,
+    "original_height": 9436,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "m-34-68-b-a-1-3",
+    "split": "val",
+    "original_width": 9243,
+    "original_height": 9594,
+    "candidates": 625,
+    "patches": 70
+  },
+  {
+    "scene": "m-34-77-b-c-2-3",
+    "split": "train",
+    "original_width": 9142,
+    "original_height": 9423,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-104-a-c-1-1",
+    "split": "train",
+    "original_width": 8788,
+    "original_height": 9671,
+    "candidates": 598,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-119-c-c-3-3",
+    "split": "train",
+    "original_width": 4352,
+    "original_height": 4750,
+    "candidates": 156,
+    "patches": 156
+  },
+  {
+    "scene": "n-33-130-a-d-3-3",
+    "split": "train",
+    "original_width": 8782,
+    "original_height": 9543,
+    "candidates": 575,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-130-a-d-4-4",
+    "split": "train",
+    "original_width": 8771,
+    "original_height": 9533,
+    "candidates": 575,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-139-c-d-2-2",
+    "split": "train",
+    "original_width": 9042,
+    "original_height": 9706,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-139-c-d-2-4",
+    "split": "train",
+    "original_width": 9046,
+    "original_height": 9707,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-139-d-c-1-3",
+    "split": "train",
+    "original_width": 9042,
+    "original_height": 9704,
+    "candidates": 624,
+    "patches": 185
+  },
+  {
+    "scene": "n-33-60-d-c-4-2",
+    "split": "train",
+    "original_width": 4136,
+    "original_height": 4701,
+    "candidates": 143,
+    "patches": 143
+  },
+  {
+    "scene": "n-33-60-d-d-1-2",
+    "split": "train",
+    "original_width": 4127,
+    "original_height": 4697,
+    "candidates": 143,
+    "patches": 143
+  },
+  {
+    "scene": "n-33-96-d-d-1-1",
+    "split": "train",
+    "original_width": 4227,
+    "original_height": 4699,
+    "candidates": 156,
+    "patches": 156
+  },
+  {
+    "scene": "n-34-106-a-b-3-4",
+    "split": "train",
+    "original_width": 8808,
+    "original_height": 9692,
+    "candidates": 598,
+    "patches": 185
+  },
+  {
+    "scene": "n-34-106-a-c-1-3",
+    "split": "train",
+    "original_width": 8797,
+    "original_height": 9674,
+    "candidates": 598,
+    "patches": 185
+  },
+  {
+    "scene": "n-34-140-a-b-3-2",
+    "split": "train",
+    "original_width": 8865,
+    "original_height": 9579,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "n-34-140-a-b-4-2",
+    "split": "train",
+    "original_width": 8873,
+    "original_height": 9586,
+    "candidates": 600,
+    "patches": 185
+  },
+  {
+    "scene": "n-34-140-a-d-3-4",
+    "split": "test",
+    "original_width": 8885,
+    "original_height": 9579,
+    "candidates": 600,
+    "patches": 70
+  },
+  {
+    "scene": "n-34-140-a-d-4-2",
+    "split": "val",
+    "original_width": 8889,
+    "original_height": 9587,
+    "candidates": 600,
+    "patches": 70
+  },
+  {
+    "scene": "n-34-61-b-a-1-1",
+    "split": "train",
+    "original_width": 4113,
+    "original_height": 4678,
+    "candidates": 143,
+    "patches": 143
+  },
+  {
+    "scene": "n-34-66-c-c-4-3",
+    "split": "test",
+    "original_width": 4199,
+    "original_height": 4727,
+    "candidates": 143,
+    "patches": 70
+  },
+  {
+    "scene": "n-34-77-a-b-1-4",
+    "split": "train",
+    "original_width": 8351,
+    "original_height": 9404,
+    "candidates": 550,
+    "patches": 185
+  },
+  {
+    "scene": "n-34-94-a-b-2-4",
+    "split": "train",
+    "original_width": 8746,
+    "original_height": 9697,
+    "candidates": 598,
+    "patches": 185
+  },
+  {
+    "scene": "n-34-97-c-b-1-2",
+    "split": "val",
+    "original_width": 4232,
+    "original_height": 4683,
+    "candidates": 156,
+    "patches": 70
+  },
+  {
+    "scene": "n-34-97-d-c-2-4",
+    "split": "train",
+    "original_width": 4230,
+    "original_height": 4672,
+    "candidates": 156,
+    "patches": 156
+  }
+]

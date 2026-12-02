@@ -1,0 +1,18 @@
+{
+  "source": "LandCover.ai v1",
+  "source_url": "https://landcover.ai/",
+  "input_root": "/kaggle/input/datasets/wafabila/vegetationcover-dataset",
+  "paired_scenes": 41,
+  "pairing": "reports/source_pairs.json",
+  "input_file_hashes": "reports/input_inventory.json",
+  "scene_split": "reports/scene_split.json",
+  "patch_locations": "reports/tile_index.json",
+  "labels": [
+    "background",
+    "building",
+    "woodland",
+    "water",
+    "road"
+  ],
+  "license": "Check source distribution license before redistribution"
+}

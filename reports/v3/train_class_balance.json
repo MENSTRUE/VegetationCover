@@ -1,0 +1,16 @@
+{
+  "pixel_counts": {
+    "background": 316205204,
+    "building": 11091818,
+    "woodland": 209193587,
+    "water": 121118441,
+    "road": 17297062
+  },
+  "class_weights": {
+    "background": 0.3714678410490736,
+    "building": 1.9833727494782403,
+    "woodland": 0.4567005604322488,
+    "water": 0.6002063573315578,
+    "road": 1.5882524917088796
+  }
+}

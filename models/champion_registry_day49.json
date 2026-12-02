@@ -1,0 +1,13 @@
+{
+    "project":  "Day49 VegetationCover",
+    "selection_rule":  "validation mIoU only",
+    "selected_experiment":  "V3 Residual U-Net",
+    "validation_miou_reported":  0.70911735049377889,
+    "exploratory_reused_scene_test_miou_reported":  0.70734725252069164,
+    "blind_test":  "NOT_PERFORMED",
+    "expected_checkpoint_sha256":  "0e517e6e509a14cba0a8fd315e83c235c8d4562a891c3818590b62759748fb83",
+    "checksum_verified":  true,
+    "checkpoint_relative_path":  "models/v3/resunet_best_v3.pt",
+    "v4_outcome":  "V4 road-aware fine-tuning did not improve validation mIoU; chose original V3 epoch 0 checkpoint",
+    "note":  "Numeric metrics transcribed from executed uploaded notebooks; checkpoint verification requires archive content and hash match."
+}

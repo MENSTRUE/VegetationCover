@@ -1,0 +1,68 @@
+{
+  "name": "Day49 VegetationCover V3",
+  "generated_utc": "2026-12-01T15:33:06.674544+00:00",
+  "dataset_source": "/kaggle/input/datasets/wafabila/vegetationcover-dataset/sources/landcover.ai.v1",
+  "dataset_input": "/kaggle/input/datasets/wafabila/vegetationcover-dataset",
+  "classes": [
+    "background",
+    "building",
+    "woodland",
+    "water",
+    "road"
+  ],
+  "train_val_test_scene_split": {
+    "train": 29,
+    "val": 6,
+    "test": 6
+  },
+  "patch_counts": {
+    "train": 4577,
+    "val": 420,
+    "test": 420
+  },
+  "config": {
+    "seed": 42,
+    "tile_size": 384,
+    "epoch_max": 45,
+    "patience": 9,
+    "per_scene_patches": {
+      "train": 160,
+      "val": 70,
+      "test": 70
+    },
+    "batch_size": 6,
+    "num_workers": 2,
+    "candidate_multiplier": 5,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0002,
+    "balanced_sampling_fraction": 0.65,
+    "weighted_ce": 0.65,
+    "dice_weight": 0.35,
+    "rare_class_ids": [
+      1,
+      3,
+      4
+    ],
+    "model_width": 32
+  },
+  "champion": "resunet",
+  "registry": {
+    "resunet": {
+      "checkpoint": "resunet_best_v3.pt",
+      "sha256": "0e517e6e509a14cba0a8fd315e83c235c8d4562a891c3818590b62759748fb83",
+      "size_bytes": 26450681,
+      "best_val_miou": 0.7091173504937789
+    },
+    "aspp_unet": {
+      "checkpoint": "aspp_unet_best_v3.pt",
+      "sha256": "e60d29ef7df22b4dac3113c5ad90025c737c30e31f7b080f6be28ea3e7fb973c",
+      "size_bytes": 35322163,
+      "best_val_miou": 0.6721932835632056
+    }
+  },
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "source_mode": "directory",
+  "heldout_reused_from_v2": true,
+  "results_file": "reports/heldout_exploratory_metrics.json"
+}

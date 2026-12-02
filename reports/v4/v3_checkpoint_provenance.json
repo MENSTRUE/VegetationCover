@@ -1,0 +1,9 @@
+{
+  "input_root": "/kaggle/input/datasets/wafabila/v3-vegetation-cover",
+  "source": "/kaggle/input/datasets/wafabila/v3-vegetation-cover/models/resunet_best_v3.pt",
+  "sha256": "0e517e6e509a14cba0a8fd315e83c235c8d4562a891c3818590b62759748fb83",
+  "v3_epoch": 40,
+  "v3_validation_miou_recorded": 0.7091173504937789,
+  "manifest_verified_from": "/kaggle/input/datasets/wafabila/v3-vegetation-cover/reports/run_manifest.json",
+  "identical_copies": 1
+}

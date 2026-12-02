@@ -1,0 +1,16 @@
+{
+  "resunet": {
+    "model": "resunet",
+    "best_validation_miou": 0.7091173504937789,
+    "epochs": 45,
+    "checkpoint": "/kaggle/working/day49_vegetationcover_v3/models/resunet_best_v3.pt",
+    "last_checkpoint": "/kaggle/working/day49_vegetationcover_v3/models/resunet_last_v3.pt"
+  },
+  "aspp_unet": {
+    "model": "aspp_unet",
+    "best_validation_miou": 0.6721932835632056,
+    "epochs": 25,
+    "checkpoint": "/kaggle/working/day49_vegetationcover_v3/models/aspp_unet_best_v3.pt",
+    "last_checkpoint": "/kaggle/working/day49_vegetationcover_v3/models/aspp_unet_last_v3.pt"
+  }
+}
