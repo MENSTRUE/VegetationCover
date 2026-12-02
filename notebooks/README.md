@@ -1,0 +1,5 @@
+# Research Notebooks — V3 and V4
+
+`Day49_VegetationCover_V3_Executed.ipynb` memuat V3: audit 41 scene LandCover.ai v1, split 29/6/6 scene seed42, model ResUNet dan ASPP U-Net, training, pilihan validation, exploratory test, checkpoint dan laporan. `Day49_VegetationCover_V4_Executed.ipynb` memuat road-aware fine-tuning yang tidak memperbaiki validation, sehingga V3 checkpoint epoch0 tetap dipilih. Kedua notebook versi eksekusi harus dipertahankan, jangan dipangkas output secara sembarangan.
+
+Kaggle input penelitian historis `/kaggle/input/datasets/wafabila/vegetationcover-dataset`; V4 memakai checkpoint V3 Kaggle private. Sumber data dan hak akses wajib dicek sebelum run. V3 manifest mencatat Python 3.13.16, torch 2.11.0+cu130; bukan dependency lock lengkap. Rujuk `reports/v3/config.json`, `scene_split.json`, `run_manifest.json` dan hindari re-split patch acak. Output harus dicatat ulang dengan SHA dan metrik terpisah; tidak ada clean-room repeat terverifikasi. Lihat [reproducibility](../docs/id/reproducibility.md).

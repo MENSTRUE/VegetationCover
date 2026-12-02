@@ -1,14 +1,19 @@
-# Day 49 Backend — V3 Residual U-Net
+# Backend — FastAPI inference service
 
-FastAPI loads **only** `models/v3/resunet_best_v3.pt` after validating the SHA-256 in `models/champion_registry_day49.json`; class order, architecture and tensor state are verified. No fake inference when model is absent: `/api/predict` returns HTTP 503. Do not load untrusted PyTorch checkpoints.
+## Arsitektur
+`app/main.py` memasang lifespan predictor load dan endpoint `/api/health`, `/api/model`, `/api/predict`. `app/core/config.py` membaca `DAY49_MODEL_PATH`, `DAY49_REGISTRY_PATH`, `DAY49_CORS_ORIGINS`, limits. `app/inference/model.py` berisi StrongUNet resunet/aspp; `app/services/predictor.py` melaksanakan SHA256 gate, strict state_dict, penanganan gambar, tiling 384 dan output base64 PNG.
 
-## Endpoints
-- `GET /api/health`: model readiness and diagnostic.
-- `GET /api/model`: class order, color palette, checkpoint hash.
-- `POST /api/predict`: multipart `file` PNG/JPEG/WEBP; outputs segmentation mask and overlay in base64 PNG, per-class pixel coverage and inference time.
+## HTTP Contract
+`POST /api/predict` multipart field `file` PNG/JPEG/WEBP maksimum 12 MiB, 16M pixel, 400 tiles. 413 oversized, 415 MIME tak sesuai, 422 gambar invalid, 503 model unavailable. Response `filename`, `width`, `height`, `inference_ms`, `classes`, `coverage_percent`, `vegetation_percent`, `model_sha256`, `mask_png_base64`, `overlay_png_base64`, `method`, `confidence_calibrated`, `tile_size`. `GET /api/health` status model dan `GET /api/model` metadata. Mask berwarna, bukan raw kelas integer geospasial.
 
-## Setup (Windows PowerShell)
-From `backend/` create venv, activate and install requirements. Run `uvicorn app.main:app --reload --host 127.0.0.1 --port 8000`. Use `pytest -q` to test API behavior. Model loading does not retrain anything.
-
-## Scope, security and limitations
-For local development only. Restricted CORS, file size, pixel and tile limits, no image retention. This is RGB pixel segmentation, not NDVI; image pixel proportions do not represent georeferenced area. Edge-padded tiling may produce seam artifacts. Evaluation benchmarks are not repeated in the API; confidence is not calibrated. Deployment behind HTTPS/reverse proxy and authentication requires separate work.
+## Setup dan tests Windows
+```powershell
+cd backend
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe check_real_checkpoint.py
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+4 pytest PASS dan checkpoint SHA/synthetic smoke PASS dari log pengguna. Smoke bukan validasi ketepatan gambar nyata. CORS loopback dan respons synchronous; tidak ada auth, rate limit atau penyimpanan permanen. Jangan public deploy tanpa hardening. Baca [Architecture](../docs/id/architecture.md), [Model card](../docs/id/model_card.md).

@@ -1,8 +1,16 @@
-# Day49 Frontend
+# Frontend — React + Vite
 
-React 19 + Vite interface with actual FastAPI integration (no fake model outputs). Real data flow: image upload -> POST `/api/predict` -> PNG overlay and segmentation mask -> coverage percentages -> PNG/JSON export. Status indicator uses `/api/health`. Supports upload/drag-drop, validation, loading, failure, empty and responsive states.
+## Komponen nyata
+Single-page `src/pages/App.jsx` menampilkan sidebar status model, upload via file selection/drag-and-drop, API status, result tabs Overlay/Mask/Original, class composition, export PNG/JSON. Styling `src/styles/main.css`; integrasi `src/services/api.js`, entry `src/main.jsx`. `VITE_API_URL` dari `.env.example` atau default `http://127.0.0.1:8000`. Tidak ada database, login, routing multi-page atau caching hasil di server.
 
-## Run (PowerShell)
-`cd frontend; npm install; Copy-Item .env.example .env -ErrorAction SilentlyContinue; npm run dev`
+## Build dan menjalankan
+```powershell
+cd frontend
+npm ci
+npm run build
+npm run dev
+```
+UI di `http://127.0.0.1:5173`; backend harus hidup di port 8000 dan melewati pemeriksaan checkpoint. Tidak ada upload otomatis ke pihak ketiga menurut kode yang diaudit. Browser real-image inference terlihat berhasil pada screenshot; tes export tiap tombol di lingkungan bersih belum dilaporkan. UX error/loading wajib dicek bila backend offline atau file invalid.
 
-Open http://127.0.0.1:5173 after FastAPI is running at port 8000. Build: `npm run build`. No telemetry or uploads to external services are implemented; uploaded images travel to local backend only. API URL configured by `VITE_API_URL`. Browser will have normal CORS constraints. PNG output is a *colorized label map*, not raw indexed classes; the JSON report includes percentage metadata, not the raw label raster.
+## Kontrak dan keamanan
+Frontend mengirim `FormData` dengan field `file` ke `POST /api/predict`, menerima JSON/base64 mask/overlay. Kunci atau token jangan disimpan pada `VITE_` variables (terlihat oleh browser). Baca [API Contract](../docs/id/architecture.md), [Deployment](../docs/id/deployment.md), [Troubleshooting](../docs/id/troubleshooting.md).
