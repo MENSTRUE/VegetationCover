@@ -1,0 +1,7 @@
+﻿PROJECT=D:\porto\100 day\day 49
+DATASET_STORAGE=D:\porto\100 day\Environment_Datasets\Day49_Vegetation_Cover
+DATASET_STATUS=NOT_VERIFIED
+
+D:\porto\100 day\Environment_Datasets\Day49_TreeCanopy_Counter\testining data.zip
+D:\porto\100 day\Environment_Datasets\Day49_TreeCanopy_Counter\training data.zip
+D:\porto\100 day\Environment_Datasets\Day49_Vegetation_Cover\landcover.ai.v1.zip
